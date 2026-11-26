@@ -90,3 +90,6 @@ Documento-fonte da automação. A tarefa agendada lê este arquivo, escolhe as p
 | 25 | 2026-11-23 | Você sabia? | Nota geral esconde a nota por categoria (limpeza 4,3) (pauta nova, fora do banco) | rascunho no Metricool |
 | 26 | 2026-11-25 | Institucional | Do PMS ao painel em 3 passos (Stays/Hostaway → métricas → equipe) (pauta nova, fora do banco) | rascunho no Metricool |
 | 27 | 2026-11-27 | Você sabia? | Black Friday: desconto sobe a ocupação e pode baixar o RevPAR | rascunho no Metricool |
+| 28 | 2026-11-30 | Novidade | Bookalyze no Claude: feche o ano perguntando (perguntas de exemplo, somente leitura) | rascunho no Metricool |
+| 29 | 2026-12-02 | Você sabia? | Concentração de receita em um canal (72% de uma OTA) (pauta nova, fora do banco) | rascunho no Metricool |
+| 30 | 2026-12-04 | Institucional | 2027 começa com 2026 em números (YoY, ranking, métricas por imóvel) (pauta nova, fora do banco) | rascunho no Metricool |
