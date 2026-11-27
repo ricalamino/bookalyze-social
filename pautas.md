@@ -42,6 +42,8 @@ Documento-fonte da automação. A tarefa agendada lê este arquivo, escolhe as p
 - Comparativos YoY e MoM
 - Ranking de imóveis por performance
 - Integração com Ayrton Hostay *(só postar quando lançada)*
+- Inteligência: 21 tipos de alerta (preço e demanda, ocupação e inventário, avaliações, hóspedes, canais, performance das unidades). Prioridades Emergencial / Oportunidade / Sugestão; cada card traz imóvel, números e ação sugerida; equipe marca Feito / Visto / Arquivar; alertas podem ser desligados. Ângulos futuros: um post por grupo de alerta, hóspede VIP chegando, canal com mais de 80% da receita. Não dizer que nota baixa "pode ser revertida".
+- Controle de Limpeza: quadro do dia (hoje, em andamento, concluídas), janela de limpeza, aviso de turnover, alertas (atrasada, sem responsável, reserva alterada após o planejamento, problema relatado pelo prestador com foto/vídeo), "O que falta" (reposição), equipe com início e fim por pessoa. Ângulos futuros: turnover apertado, "O que falta" como lista de compras, problema relatado com foto.
 
 ### 3. Você sabia? (educativo)
 - RevPAR = ADR × ocupação. Ocupação alta com diária baixa pode render menos.
@@ -93,3 +95,5 @@ Documento-fonte da automação. A tarefa agendada lê este arquivo, escolhe as p
 | 28 | 2026-11-30 | Novidade | Bookalyze no Claude: feche o ano perguntando (perguntas de exemplo, somente leitura) | rascunho no Metricool |
 | 29 | 2026-12-02 | Você sabia? | Concentração de receita em um canal (72% de uma OTA) (pauta nova, fora do banco) | rascunho no Metricool |
 | 30 | 2026-12-04 | Institucional | 2027 começa com 2026 em números (YoY, ranking, métricas por imóvel) (pauta nova, fora do banco) | rascunho no Metricool |
+| 31 | 2026-12-07 | Novidade | Inteligência: o que fazer hoje (21 alertas, prioridades, Feito/Visto/Arquivar) | rascunho no Metricool |
+| 32 | 2026-12-11 | Novidade | Controle de Limpeza: todas as limpezas do dia num quadro só | rascunho no Metricool |
