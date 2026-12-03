@@ -97,3 +97,4 @@ Documento-fonte da automação. A tarefa agendada lê este arquivo, escolhe as p
 | 30 | 2026-12-04 | Institucional | 2027 começa com 2026 em números (YoY, ranking, métricas por imóvel) (pauta nova, fora do banco) | rascunho no Metricool |
 | 31 | 2026-12-07 | Novidade | Inteligência: o que fazer hoje (21 alertas, prioridades, Feito/Visto/Arquivar) | rascunho no Metricool |
 | 32 | 2026-12-11 | Novidade | Controle de Limpeza: todas as limpezas do dia num quadro só | rascunho no Metricool |
+| 33 | 2026-12-09 | Você sabia? | Antecedência média: Réveillon esgotado em setembro pode ser diária barata (olhar o Carnaval) | rascunho no Metricool |
