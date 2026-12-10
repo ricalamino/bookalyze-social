@@ -98,3 +98,6 @@ Documento-fonte da automação. A tarefa agendada lê este arquivo, escolhe as p
 | 31 | 2026-12-07 | Novidade | Inteligência: o que fazer hoje (21 alertas, prioridades, Feito/Visto/Arquivar) | rascunho no Metricool |
 | 32 | 2026-12-11 | Novidade | Controle de Limpeza: todas as limpezas do dia num quadro só | rascunho no Metricool |
 | 33 | 2026-12-09 | Você sabia? | Antecedência média: Réveillon esgotado em setembro pode ser diária barata (olhar o Carnaval) | rascunho no Metricool |
+| 34 | 2026-12-14 | Institucional | Equipe maior na temporada, a conta não muda (cobrança por portfólio, não por usuário) | rascunho no Metricool |
+| 35 | 2026-12-16 | Novidade | Prestação de contas de dezembro: receita e despesa por acomodação, ajuste manual | rascunho no Metricool |
+| 36 | 2026-12-18 | Você sabia? | Taxa de retorno de hóspedes (pauta nova, fora do banco) | rascunho no Metricool |
