@@ -101,3 +101,6 @@ Documento-fonte da automação. A tarefa agendada lê este arquivo, escolhe as p
 | 34 | 2026-12-14 | Institucional | Equipe maior na temporada, a conta não muda (cobrança por portfólio, não por usuário) | rascunho no Metricool |
 | 35 | 2026-12-16 | Novidade | Prestação de contas de dezembro: receita e despesa por acomodação, ajuste manual | rascunho no Metricool |
 | 36 | 2026-12-18 | Você sabia? | Taxa de retorno de hóspedes (pauta nova, fora do banco) | rascunho no Metricool |
+| 37 | 2026-12-21 | Novidade | Controle de Limpeza: turnover apertado, janela entre saída e entrada | rascunho no Metricool |
+| 38 | 2026-12-23 | Você sabia? | Páscoa muda de mês (abril em 2026, março em 2027) e distorce o YoY (pauta nova, fora do banco) | rascunho no Metricool |
+| 39 | 2026-12-25 | Institucional | Boas festas para quem trabalha no Natal (pauta nova, fora do banco) | rascunho no Metricool |
