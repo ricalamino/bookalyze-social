@@ -104,3 +104,6 @@ Documento-fonte da automação. A tarefa agendada lê este arquivo, escolhe as p
 | 37 | 2026-12-21 | Novidade | Controle de Limpeza: turnover apertado, janela entre saída e entrada | rascunho no Metricool |
 | 38 | 2026-12-23 | Você sabia? | Páscoa muda de mês (abril em 2026, março em 2027) e distorce o YoY (pauta nova, fora do banco) | rascunho no Metricool |
 | 39 | 2026-12-25 | Institucional | Boas festas para quem trabalha no Natal (pauta nova, fora do banco) | rascunho no Metricool |
+| 40 | 2026-12-28 | Novidade | Controle de Limpeza: "O que falta" vira lista de compras (reposição por imóvel) | rascunho no Metricool |
+| 41 | 2026-12-30 | Você sabia? | Reserva que atravessa a virada: receita e ocupação contadas por noite, não pelo check-in (pauta nova, fora do banco) | rascunho no Metricool |
+| 42 | 2027-01-01 | Institucional | Feliz 2027: sem esperar janeiro fechar (sem planilha, mês em andamento) | rascunho no Metricool |
