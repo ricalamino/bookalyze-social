@@ -36,7 +36,7 @@ Documento-fonte da automação. A tarefa agendada lê este arquivo, escolhe as p
 
 ### 2. Novidades (funcionalidades)
 - Bookalyze no Claude (servidor MCP): pergunte aos seus dados em linguagem natural. Somente leitura.
-- Prestação de contas: receita e despesa por mês e por acomodação, com ajustes manuais
+- Prestação de contas: receita e despesa por mês e por acomodação, com ajustes manuais. Cada saída tem status pago / a pagar; reserva hospedada em outro imóvel gera repasse para a prestação do outro proprietário (confirmado pelo Ricardo em 30/12/2026). Na arte, usar "saldo do proprietário", nunca "lucro".
 - Portal do Investidor *(confirmar com o Ricardo o que mostrar antes de postar)*
 - Alertas operacionais
 - Comparativos YoY e MoM
@@ -107,3 +107,4 @@ Documento-fonte da automação. A tarefa agendada lê este arquivo, escolhe as p
 | 40 | 2026-12-28 | Novidade | Controle de Limpeza: "O que falta" vira lista de compras (reposição por imóvel) | rascunho no Metricool |
 | 41 | 2026-12-30 | Você sabia? | Reserva que atravessa a virada: receita e ocupação contadas por noite, não pelo check-in (pauta nova, fora do banco) | rascunho no Metricool |
 | 42 | 2027-01-01 | Institucional | Feliz 2027: sem esperar janeiro fechar (sem planilha, mês em andamento) | rascunho no Metricool |
+| 43 | 2027-01-04 | Novidade | Prestação de contas: cada real da reserva com destino e status (pago/a pagar, repasse entre apartamentos) | rascunho no Metricool |
