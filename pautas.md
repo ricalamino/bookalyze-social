@@ -108,3 +108,5 @@ Documento-fonte da automação. A tarefa agendada lê este arquivo, escolhe as p
 | 41 | 2026-12-30 | Você sabia? | Reserva que atravessa a virada: receita e ocupação contadas por noite, não pelo check-in (pauta nova, fora do banco) | rascunho no Metricool |
 | 42 | 2027-01-01 | Institucional | Feliz 2027: sem esperar janeiro fechar (sem planilha, mês em andamento) | rascunho no Metricool |
 | 43 | 2027-01-04 | Novidade | Prestação de contas: cada real da reserva com destino e status (pago/a pagar, repasse entre apartamentos) | rascunho no Metricool |
+| 44 | 2027-01-06 | Você sabia? | Nem todo cancelamento custa igual: quantos dias antes do check-in a reserva caiu (pauta nova, fora do banco) | rascunho no Metricool |
+| 45 | 2027-01-08 | Institucional | Vai crescer em 2027? O 3º imóvel entra no mesmo painel (a partir de 2 imóveis) | rascunho no Metricool |
